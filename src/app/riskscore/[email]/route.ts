@@ -1,3 +1,5 @@
+import { API_BASE_URL } from "@/lib/config";
+
 export async function GET(
   request: Request,
   { params }: { params: Promise<{ email: string }> }
@@ -7,7 +9,7 @@ export async function GET(
     const { email } = await params;
 
     const response = await fetch(
-      `https://dev.stedi.me/riskscore/${email}`,
+      `${API_BASE_URL}/riskscore/${email}`,
       {
         method: "GET",
         headers: {
