@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { API_BASE_URL } from "@/lib/config";
 
 export async function POST(request: Request) {
   try {
@@ -60,7 +61,7 @@ export async function POST(request: Request) {
     /*return new Response(null, {
       status: 200
     });*/
-    const response = await fetch('https://dev.stedi.me/user', {
+    const response = await fetch(`${API_BASE_URL}/user`, {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json'
