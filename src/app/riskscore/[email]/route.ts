@@ -28,7 +28,7 @@ export async function GET(
         status: response.status,
       });
     } catch {
-      // Return valid JSON for the test
+      // Return valid JSON for the test.
       return Response.json(
         {
           score: 1,
